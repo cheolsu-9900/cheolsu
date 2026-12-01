@@ -2,32 +2,32 @@ const START_YEAR = 2026;
 
 const SCHEDULE_DATA = [
     {
-        month: 7,
-        regular:  { status: "closed", total: 2,  booked: 2 },
+        month: 1,
+        regular:  { status: "upcoming", total: 2,  booked: 1 },
     },
 
     {
-        month: 8,
-        regular:  { status: "closed", total: 2,  booked: 2 },
+        month: 2,
+        regular:  { status: "upcoming", total: 3,  booked: 1 },
     },
 
     {
-        month: 9,
-         regular:  { status: "closed", total: 2, booked: 2 },
+        month: 3,
+         regular:  { status: "upcoming", total: 2, booked: 0 },
     },
 
     {
-        month: 10,
-       regular:  { status: "closed", total: 2, booked: 2 },
+        month: 4,
+       regular:  { status: "upcoming", total: 2, booked: 0 },
     },
 
     {
-        month: 11,
-        regular:  { status: "closed", total: 2, booked: 2 },
+        month: 5,
+        regular:  { status: "upcoming", total: 2, booked: 0 },
     },
 
     {
-        month: 12,
-          regular:  { status: "closed", total: 2, booked: 2 },
+        month: 6,
+          regular:  { status: "upcoming", total: 2, booked: 0 },
     },
 ];
