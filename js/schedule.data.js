@@ -1,4 +1,4 @@
-const START_YEAR = 2026;
+const START_YEAR = 2027;
 
 const SCHEDULE_DATA = [
     {
