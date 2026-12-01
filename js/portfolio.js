@@ -77,6 +77,7 @@ $(document).ready(function () {
                 src: "/cheolsu/img/portfolio/p_type10.png",
                 titleKo: "치지직 / 애불님",
                 titleEn: "CHZZK / Ehbul",
+              } 
         ]
     };
 
