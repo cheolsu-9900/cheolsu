@@ -72,7 +72,11 @@ $(document).ready(function () {
                 src: "/cheolsu/img/portfolio/p_type9.png",
                 titleKo: "비공개",
                 titleEn: "Private",
-              }
+              },
+             {
+                src: "/cheolsu/img/portfolio/p_type10.png",
+                titleKo: "치지직 / 애불님",
+                titleEn: "CHZZK / Ehbul",
         ]
     };
 
